@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RESHAM — Woven for the Modern Begum</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Marcellus&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Announcement bar -->
+<div class="announce-bar">
+  <p>✦ Free delivery across Pakistan on orders above Rs. 5,000 &nbsp;|&nbsp; Eid Collection now live &nbsp;✦</p>
+</div>
+
+<!-- Navbar -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <div class="logo">
+      <span class="logo-urdu">ریشم</span>
+      <span class="logo-en">RESHAM</span>
+    </div>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#new-arrivals">New Arrivals</a>
+      <a href="#lawn">Lawn</a>
+      <a href="#chiffon">Chiffon</a>
+      <a href="#bridal">Bridal</a>
+      <a href="#fabric-guide">Fabric Guide</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search suits, lawn, chiffon...">
+        <span class="icon">⌕</span>
+      </div>
+      <button class="icon-btn" id="cartBtn" aria-label="Cart">
+        🛍
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">Handpicked Fabric &nbsp;·&nbsp; Season 2026</p>
+    <h1>Woven for the<br><em>Modern Begum</em></h1>
+    <p class="hero-sub">Unstitched &amp; stitched three-piece suits in lawn, chiffon, silk and organza — cut for comfort, embroidered for occasion.</p>
+    <div class="hero-cta">
+      <a href="#new-arrivals" class="btn btn-primary">Shop New Arrivals</a>
+      <a href="#fabric-guide" class="btn btn-outline">Explore Fabrics</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="jharoka">
+      <img src="https://picsum.photos/seed/resham-hero/700/900" alt="Featured suit">
+    </div>
+    <div class="hero-badge">
+      <span class="badge-num">300+</span>
+      <span class="badge-label">Handloom Designs</span>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORY STRIP -->
+<section class="category-strip">
+  <button class="cat-pill active" data-filter="all">All</button>
+  <button class="cat-pill" data-filter="lawn">Lawn</button>
+  <button class="cat-pill" data-filter="chiffon">Chiffon</button>
+  <button class="cat-pill" data-filter="silk">Silk</button>
+  <button class="cat-pill" data-filter="organza">Organza</button>
+  <button class="cat-pill" data-filter="bridal">Bridal</button>
+  <button class="cat-pill" data-filter="casual">Casual</button>
+</section>
+
+<!-- NEW ARRIVALS / PRODUCT GRID -->
+<section class="section" id="new-arrivals">
+  <div class="section-head">
+    <p class="eyebrow">Curated for you</p>
+    <h2>New Arrivals</h2>
+  </div>
+  <div class="product-grid" id="productGrid"></div>
+</section>
+
+<!-- DIVIDER -->
+<div class="divider"><span>✦</span></div>
+
+<!-- PROMO BANNER -->
+<section class="promo-banner">
+  <div class="promo-text">
+    <p class="eyebrow">Limited Time</p>
+    <h2>Eid Edit — Flat 20% Off Chiffon Formals</h2>
+    <p>Use code <strong>EID20</strong> at checkout. Offer valid till stock lasts.</p>
+    <a href="#chiffon" class="btn btn-light">Shop the Edit</a>
+  </div>
+</section>
+
+<!-- LAWN SECTION -->
+<section class="section" id="lawn">
+  <div class="section-head">
+    <p class="eyebrow">Everyday Elegance</p>
+    <h2>Lawn Collection</h2>
+  </div>
+  <div class="product-grid" id="lawnGrid"></div>
+</section>
+
+<!-- BRIDAL FEATURE -->
+<section class="section bridal-feature" id="bridal">
+  <div class="section-head">
+    <p class="eyebrow">The Big Day</p>
+    <h2>Bridal Edit</h2>
+  </div>
+  <div class="bridal-grid" id="bridalGrid"></div>
+</section>
+
+<!-- CHIFFON SECTION -->
+<section class="section" id="chiffon">
+  <div class="section-head">
+    <p class="eyebrow">Formal Wear</p>
+    <h2>Chiffon &amp; Silk Formals</h2>
+  </div>
+  <div class="product-grid" id="chiffonGrid"></div>
+</section>
+
+<!-- FABRIC GUIDE -->
+<section class="section fabric-guide" id="fabric-guide">
+  <div class="section-head light">
+    <p class="eyebrow">Know Your Fabric</p>
+    <h2>The RESHAM Fabric Guide</h2>
+  </div>
+  <div class="fabric-cards">
+    <div class="fabric-card">
+      <h3>Lawn</h3>
+      <p>Lightweight, breathable cotton — perfect for Pakistan's summers. Soft against the skin, holds print and embroidery beautifully.</p>
+    </div>
+    <div class="fabric-card">
+      <h3>Chiffon</h3>
+      <p>Sheer, flowy and elegant. A formal-wear staple, usually paired with a raw silk or grip inner for structure.</p>
+    </div>
+    <div class="fabric-card">
+      <h3>Silk</h3>
+      <p>Rich sheen and a heavier drape. Favoured for festive and bridal pieces where the fabric itself makes a statement.</p>
+    </div>
+    <div class="fabric-card">
+      <h3>Organza</h3>
+      <p>Crisp and semi-transparent with body — ideal for structured dupattas, statement sleeves and layered hems.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section testimonials">
+  <div class="section-head">
+    <p class="eyebrow">From Our Customers</p>
+    <h2>Loved Across Pakistan</h2>
+  </div>
+  <div class="testimonial-track">
+    <div class="testimonial-card">
+      <p>“The fabric quality is exactly as described — the lawn print suit I ordered for Eid looked even better in person.”</p>
+      <span>— Ayesha, Lahore</span>
+    </div>
+    <div class="testimonial-card">
+      <p>“Ordered a bridal maxi for my sister's mehndi. Stitching and embroidery were flawless, delivered on time.”</p>
+      <span>— Hina, Karachi</span>
+    </div>
+    <div class="testimonial-card">
+      <p>“Their chiffon formals are worth every rupee. Customer service helped me pick the right size too.”</p>
+      <span>— Sana, Islamabad</span>
+    </div>
+    <div class="testimonial-card">
+      <p>“Fast delivery to Gujranwala and the packaging felt premium. Will definitely order again.”</p>
+      <span>— Mahnoor, Gujranwala</span>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY STRIP -->
+<section class="gallery-strip">
+  <img src="https://picsum.photos/seed/resham-g1/400/400" alt="">
+  <img src="https://picsum.photos/seed/resham-g2/400/400" alt="">
+  <img src="https://picsum.photos/seed/resham-g3/400/400" alt="">
+  <img src="https://picsum.photos/seed/resham-g4/400/400" alt="">
+  <img src="https://picsum.photos/seed/resham-g5/400/400" alt="">
+  <img src="https://picsum.photos/seed/resham-g6/400/400" alt="">
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <h2>Be the first to know</h2>
+  <p>New drops, sales and styling notes — straight to your inbox.</p>
+  <form id="newsletterForm">
+    <input type="email" placeholder="you@example.com" required>
+    <button type="submit" class="btn btn-primary">Subscribe</button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" id="contact">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <div class="logo">
+        <span class="logo-urdu">ریشم</span>
+        <span class="logo-en">RESHAM</span>
+      </div>
+      <p>Premium unstitched &amp; stitched Pakistani ethnic wear — lawn, chiffon, silk and organza, delivered nationwide.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <a href="#new-arrivals">New Arrivals</a>
+      <a href="#lawn">Lawn Collection</a>
+      <a href="#chiffon">Chiffon &amp; Silk</a>
+      <a href="#bridal">Bridal Edit</a>
+    </div>
+    <div class="footer-col">
+      <h4>Help</h4>
+      <a href="#">Track Order</a>
+      <a href="#">Size Guide</a>
+      <a href="#">Returns &amp; Exchange</a>
+      <a href="#">Shipping Info</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p>📍 Gujranwala, Punjab, Pakistan</p>
+      <p>📞 +92 300 1234567</p>
+      <p>✉ hello@resham.pk</p>
+      <div class="socials">
+        <a href="#">FB</a><a href="#">IG</a><a href="#">TT</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 RESHAM. All rights reserved. Built as a student e-commerce assignment.</p>
+  </div>
+</footer>
+
+<!-- PRODUCT DETAIL MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="product-modal" id="productModal">
+    <button class="modal-close" id="modalClose">✕</button>
+    <div class="modal-body" id="modalBody"><!-- injected by JS --></div>
+  </div>
+</div>
+
+<!-- CART DRAWER -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="cart-head">
+    <h3>Your Bag</h3>
+    <button id="cartClose">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span>Subtotal</span>
+      <span id="cartSubtotal">Rs. 0</span>
+    </div>
+    <button class="btn btn-primary btn-full" id="checkoutBtn">Checkout</button>
+  </div>
+</aside>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
